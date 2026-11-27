@@ -11,6 +11,7 @@ Last updated: 2026-11-27
 - Time budget (sprint): ~12 hrs/day, 7 hrs ghum (non-negotiable). Dec 3 bikel theke rest.
 - Pichhiye porle: M6 cut hobe, M4/M5 na.
 - Wallpaper: `docs/edustream_sprint_wallpaper_4k.png`.
+- Starting point: Python syntax jana (kichu problem solving korechi), kintu **Python OOP ar Python project setup (venv, pip, pyproject.toml, pytest, package structure) ekdom notun**. Strong: PHP/Laravel, JavaScript, Docker. Tai Day 1 shuru: setup walkthrough Composer/npm analogy diye (~45 min), tarpor PHP OOP analogy diye Python OOP crash course (~2 hr).
 
 ## Current position
 - Phase 1 (Sprint), Day 1 — Milestone 1 (Python + OOP)
