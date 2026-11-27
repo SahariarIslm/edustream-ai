@@ -2,83 +2,87 @@
 
 Last updated: 2026-11-27
 
+## Context (source of truth — ager 12-week plan-er upore eta prioritize hobe)
+- **Phase 1 — Sprint:** Fri Nov 27 → Thu Dec 3 (7 din). Dec 4 new office-e joining.
+- Sprint goal: shob 6 milestone-er **thin slice** — end-to-end working demo.
+- Sprint-e **DSA practice nai**. Shudhu code-e newa data structure/algorithm decision `dsa/DSA_LOG.md`-e log hobe (kothay, kon method/route, keno).
+- Sprint-e AWS = **minimum deploy** (EC2 + S3, RDS optional). Baki AWS/production Phase 2-te.
+- **Phase 2 — Depth:** Dec 5 → Feb 21 (~11 weeks, job-er pasha-pashi ~10–12 hrs/week). DSA mastery + AWS production + Break/Defend depth.
+- Time budget (sprint): ~12 hrs/day, 7 hrs ghum (non-negotiable). Dec 3 bikel theke rest.
+- Pichhiye porle: M6 cut hobe, M4/M5 na.
+- Wallpaper: `docs/edustream_sprint_wallpaper_4k.png`.
+
 ## Current position
-- Milestone: 1 — Python + OOP
-- Week: 1
-- Mode: **7-day sprint (Nov 27 – Dec 3)**, new office-e joining Dec 4
-- Time budget: ~12 hrs/day, 7 hrs ghum (non-negotiable)
-- Sprint goal: shob 6 milestone-er **thin slice** (working demo). Senior-level depth + DSA mastery sprint-er pore, weekday-te.
-
-## 7-day sprint plan
-| Day | Date | Focus | Done when |
-|-----|------|-------|-----------|
-| 1 | Nov 27 | M1: Python OOP package (Course, Lesson, Student, Enrollment), dataclasses, type hints, pytest | Django chhara package + 8–10 tests pass |
-| 2 | Nov 28 | M2: Django models, migrations, auth, Course/Lesson/Enrollment DRF APIs | CRUD + enroll API kaj kore |
-| 3 | Nov 29 | M2: roles/permissions, pagination, progress tracking, N+1 fix, API tests | Instructor/student roles + tests |
-| 4 | Nov 30 | M3: FastAPI service, Pydantic, Docker Compose, Redis + Celery | Django ↔ FastAPI HTTP call, compose up |
-| 5 | Dec 1 | M4: upload → Celery → FFmpeg → HLS (2 resolutions) → browser player | Video 360p/720p HLS-e play hoy |
-| 6 | Dec 2 | M5: transcript (Whisper), chunking, embeddings (pgvector), "Ask this video" | Timestamp shoho answer |
-| 7 | Dec 3 | M6: half day — EC2 + S3 (+RDS jodi shomoy thake) deploy, README + architecture diagram. Bikel theke **rest** | Public URL + README |
-
-Protidin: ~1 hr DSA (shudhu project-e use hoy emon topic) + 30 min self-quiz (Explain/Defend).
-
-## Sprint-e ja cut kora holo (pore korbe)
-- DSA full 8-step mastery (70 problems, spaced revision)
-- CloudFront, ECS, CI/CD, CloudWatch alerts, load test
-- Deep "Break" phase (failure scenario testing)
+- Phase 1 (Sprint), Day 1 — Milestone 1 (Python + OOP)
 
 ## Milestone status
-| # | Milestone | Weeks | Status |
-|---|-----------|-------|--------|
-| 1 | Python + OOP | 1–2 | In progress |
-| 2 | Django + DRF | 3–4 | Not started |
-| 3 | FastAPI + networking + microservices | 5–6 | Not started |
-| 4 | Video compression + streaming | 7–8 | Not started |
-| 5 | LLM + RAG | 9–10 | Not started |
-| 6 | AWS + production | 11–12 | Not started |
+| # | Milestone | Sprint day | Date | Sprint scope (thin slice) | Status |
+|---|-----------|-----------|------|---------------------------|--------|
+| 1 | Python + OOP | Day 1 | Fri Nov 27 | Course/Lesson/Student/Enrollment, exceptions, EnrollmentService, 10+ tests | In progress |
+| 2 | Django + DRF | Day 2–3 | Nov 28–29 | Models, auth, roles, CRUD + enroll + progress API, pagination, N+1 fix, API tests | Not started |
+| 3 | FastAPI + microservices | Day 4 | Mon Nov 30 | FastAPI service, Pydantic, Django ↔ FastAPI HTTP, Docker Compose, Redis + Celery, health checks | Not started |
+| 4 | Video + streaming | Day 5 | Tue Dec 1 | Upload → Celery → FFmpeg → HLS 360p/720p → browser player | Not started |
+| 5 | LLM + RAG | Day 6 | Wed Dec 2 | Whisper transcript, chunking, pgvector, "Ask this video" with timestamps | Not started |
+| 6 | AWS + production | Day 7 (half) | Thu Dec 3 | EC2 + S3 (+RDS optional), env/secrets, README + architecture diagram | Not started |
+
+Protidin: 30 min self-quiz (Explain/Defend).
+
+## Phase 2 — Dec 4-er pore (DSA + AWS + depth)
+Budget: weekday ~1–1.5 hr, weekend 4–5 hr (~10–12 hrs/week). Prothom shoptah halka — new job onboarding age.
+
+| Block | Dates | DSA (8-step mastery) | AWS / production | Depth (Break → Defend) |
+|-------|-------|----------------------|------------------|------------------------|
+| P2.1 | Dec 5–13 | Big-O, arrays/strings, hash maps/sets | — (rest + onboarding) | M1 code Break: None, empty, huge input |
+| P2.2 | Dec 14–27 | Stacks/queues, searching/sorting, linked lists, recursion | RDS PostgreSQL (jodi sprint-e skip), Secrets Manager, IAM least privilege | M2: transaction, select_for_update, N+1 measure |
+| P2.3 | Dec 28–Jan 10 | Two pointers, sliding window, prefix sums, trees/BST | SQS (Redis broker replace), EC2 → ECS | M3: timeout, retry, idempotency failure tests |
+| P2.4 | Jan 11–24 | Heaps, graphs/BFS/DFS/topo sort | CloudFront for HLS, signed URLs, S3 lifecycle | M4: CRF/bitrate vs size measurements, job failure recovery |
+| P2.5 | Jan 25–Feb 7 | Greedy/intervals, LRU, tries, top-k, nearest neighbour | VPC public/private subnets, security groups, CloudWatch logs/metrics/alarms, backups | M5: RAG evaluation set, hallucination control, token cost |
+| P2.6 | Feb 8–21 | Throughput, cache hit rate, memory/pagination cost measure | GitHub Actions CI/CD, load test, cost estimate, runbook | M6: ADRs, runbook, demo video |
+
+Protita DSA topic: explain · scratch implementation · tests · Big-O · alternative comparison · EduStream use · 3–5 problems · revise (1 week, 1 month). Revision date "Revision due"-e likha hobe.
 
 ## Done
-- 2026-10-02: Repo structure + git setup (`github.com/SahariarIslm/edustream-ai`), Week 1 plan (`docs/weekly/WEEK1_PLAN.md`, ekhon sprint-er karone outdated)
+- 2026-10-02: Repo structure + git setup (`github.com/SahariarIslm/edustream-ai`), Week 1 plan (`docs/weekly/WEEK1_PLAN.md`, ekhon outdated)
 - 2026-11-27: `dsa/` record setup — `DSA_LOG.md` (source), `build_pdf.py`, `EduStream_DSA_Record.pdf` (18 ta planned use)
+- 2026-11-27: Sprint wallpaper (`docs/edustream_sprint_wallpaper_4k.png`)
 
 ## In progress
-- Day 1: venv + `pyproject.toml` + pytest, `Course` ar `Lesson` dataclass (Task 1, `WEEK1_PLAN.md`-e hint)
+- Day 1: venv + `pyproject.toml` + pytest, `Course` ar `Lesson` dataclass
 
 ## Next task
-- `Student`, `Enrollment`, `EnrollmentService` (duplicate check) → DSA log-er prothom entry
+- `add_lesson()` duplicate order check, tarpor `Student`, `Enrollment`, `EnrollmentService` → DSA log-er prothom entry
 
 ## Weak areas (interview / concept)
 - (quiz-er por ekhane likhbe)
 
-## DSA tracker
+## DSA tracker (Phase 2-e shuru)
 Detail record: `dsa/EduStream_DSA_Record.pdf` (kothay, kon method/route-e, keno).
-Mastery checklist: explain · scratch implementation · tests · Big-O · alternative comparison · EduStream use · 3–5 problems · revise (1 week, 1 month)
-Sprint priority: Big-O, hash maps, stacks/queues, heaps (top-k), LRU.
 
-| Topic | Explain | Implement | Tests | Big-O | Compare | EduStream use | Problems solved | Revise 1w | Revise 1m |
-|-------|---------|-----------|-------|-------|---------|---------------|-----------------|-----------|-----------|
-| Big-O | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
-| Arrays / lists / strings | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
-| Hash maps / sets | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
-| Stacks / queues | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
-| Searching / sorting | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
-| Linked lists | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
-| Recursion | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
-| Two pointers / sliding window / prefix sums | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
-| Trees / BST | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
-| Heaps / priority queues | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
-| Graphs / BFS / DFS / topological sort | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
-| Greedy / intervals | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
-| LRU / caching | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
-| Tries / top-k / nearest neighbour | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
+| Topic | Block | Explain | Implement | Tests | Big-O | Compare | EduStream use | Problems solved | Revise 1w | Revise 1m |
+|-------|-------|---------|-----------|-------|-------|---------|---------------|-----------------|-----------|-----------|
+| Big-O | P2.1 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
+| Arrays / lists / strings | P2.1 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
+| Hash maps / sets | P2.1 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
+| Stacks / queues | P2.2 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
+| Searching / sorting | P2.2 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
+| Linked lists | P2.2 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
+| Recursion | P2.2 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
+| Two pointers / sliding window / prefix sums | P2.3 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
+| Trees / BST | P2.3 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
+| Heaps / priority queues | P2.4 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
+| Graphs / BFS / DFS / topological sort | P2.4 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
+| Greedy / intervals | P2.5 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
+| LRU / caching | P2.5 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
+| Tries / top-k / nearest neighbour | P2.5 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | 0/5 | | |
 
 ## Revision due
 - (topic, date)
 
 ## Decisions (ADR index)
-- 2026-11-27: Dec 4 deadline-er jonno 12-week roadmap theke 7-day thin-slice sprint-e switch. Depth pore.
+- 2026-11-27: Dec 4 deadline-er jonno 12-week roadmap theke 7-day thin-slice sprint + Phase 2 depth plan-e switch.
+- 2026-11-27: DSA practice + AWS production (CloudFront, ECS, SQS, VPC, CloudWatch, CI/CD) Phase 2-te shift.
 - 2026-11-27: `dsa/` = documentation (kothay/keno), `dsa-notebook/` = scratch implementation + problem practice.
 
 ## Session log
 - 2026-10-02: Project setup, roadmap review, repo structure.
-- 2026-11-27: Deadline (Dec 4 joining) fix holo, 7-day sprint plan. Repo check: shudhu structure, code nai. `dsa/` record banano holo, PROGRESS.md repo-te sync.
+- 2026-11-27: Deadline (Dec 4 joining) fix, 7-day sprint plan. Repo check: shudhu structure, code nai. `dsa/` record, wallpaper, PROGRESS.md repo-te sync. Milestone table sprint date-e, Phase 2 (DSA + AWS) plan add.
