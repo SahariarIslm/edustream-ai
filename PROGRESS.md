@@ -1,6 +1,6 @@
 # EduStream AI — Progress Tracker
 
-Last updated: 2026-11-28
+Last updated: 2026-11-29
 
 ## Context (source of truth — ager 12-week plan-er upore eta prioritize hobe)
 - **Phase 1 — Sprint:** Fri Nov 27 → Thu Dec 3 (7 din). Dec 4 new office-e joining.
@@ -17,10 +17,10 @@ Last updated: 2026-11-28
 - **Docker Desktop** install M3 (Tue Dec 1)-er age (WSL2 + restart lagte pare).
 - Starting point: Python syntax jana (kichu problem solving korechi), kintu **Python OOP ar Python project setup (venv, pip, pyproject.toml, pytest, package structure) ekdom notun**. Strong: PHP/Laravel, JavaScript, Docker. Day 1: setup walkthrough Composer/npm analogy diye, tarpor PHP OOP analogy diye Python OOP crash course (~2 hr, alada kore — merge kora hobe na, Sahariar-er decision).
 - **Teaching rule:** protita concept PHP vs Python, Python OOP vs PHP OOP, Django/FastAPI vs Laravel compare kore bujhabe (age PHP-te ki, tarpor Python-e ki, tarpor kothay mile na). Mapping table: `PROJECT.md`.
-- **Dec 3-er moddhe thin slice complete — non-negotiable, full effort.**
+- **2026-11-28 decision: depth > deadline.** Personal learning project — bhalo kore shikha age, timeline pichale pichabe. Sprint date-gulo ekhon **target**, non-negotiable na. Protita topic-e full format (nije likhbe → Break → Defend). Dec 4-er por ~10–12 hr/week-e baki milestone cholbe.
 
 ## Current position
-- Phase 1 (Sprint), Day 2 (Sat Nov 28) — Milestone 1 (Python + OOP), Part 2 (OOP crash course), Topic 1
+- Sun Nov 29 (sprint Day 3) — Milestone 1 (Python + OOP), Part 2 (OOP crash course), Topic 6 (inheritance/super/MRO). Plan B-er target theke ~2 din pichhe; depth > deadline decision onujayi cholche.
 
 ## Milestone status (Plan B — 2026-11-28)
 | # | Milestone | Date | Sprint scope (thin slice) | +1 hr M6 track (oi din) | Status |
@@ -54,10 +54,11 @@ Protita DSA topic: explain · scratch implementation · tests · Big-O · altern
 - 2026-11-27: `dsa/` record setup — `DSA_LOG.md` (source), `build_pdf.py`, `EduStream_DSA_Record.pdf` (18 ta planned use)
 - 2026-11-27: Sprint wallpaper (`docs/edustream_sprint_wallpaper_4k.png`)
 - 2026-11-27: M1 Part 1 — Python 3.13.17 (Install Manager, `py -V:3.13`), `.venv` (milestone-wise), `pyproject.toml` (setuptools, `[dev]` extra, src layout, pytest config), `src/edustream/__init__.py`, editable install, `tests/test_smoke.py` → 1 passed. `.gitignore`-e `*.egg-info/`.
-- 2026-11-28: Part 2 Topic 1 (class/`__init__`/self) — exercise 1 likha (review-e bug: `is_long()` str return).
+- 2026-11-28: Part 2 Topic 1–4 (class/self, instance vs class attribute, `_private` + `@property`) — scratch/oop_01–03.
+- 2026-11-29: Topic 5 (`__repr__`/`__eq__`/`__hash__`) — scratch/oop_04. Entity vs Value Object concept.
 
 ## In progress
-- M1 Part 2: OOP crash course (Topic 1 fix + Break a/b, tarpor Topic 2–10)
+- M1 Part 2: Topic 6–10 (inheritance/MRO, abc, classmethod/staticmethod, dataclass, custom exceptions)
 
 ## Next task
 - Part 3: `Course` + `Lesson` dataclass → `add_lesson()` duplicate order check (DSA log #1) → `Student`, `Enrollment`, exceptions, `EnrollmentService` → 8+ tests
@@ -67,6 +68,10 @@ Protita DSA topic: explain · scratch implementation · tests · Big-O · altern
 - venv-ke "security" bolechilo — venv = dependency/version isolation, security boundary na (security → Docker/container/OS user). venv interpreter copy na, `pyvenv.cfg` `home` base Python-e point kore.
 - `pip install .` vs `pip install -e .` (editable) jana chilo na.
 - `-> bool` hint diye `str` ("True"/"False") return — type hint runtime-e enforce hoy na; non-empty string truthy. `is_*` method = bool, formatting caller-er kaj.
+- Break/Defend/prediction step skip korar tendency — format follow korte hobe.
+- Laravel `$a->is($b)` = object reference bolechilo — asholei primary key + table + connection compare kore (reference = `===`). Entity = id diye equality, Value Object = shob value diye + immutable.
+- Mutable field diye hash → set-e object "harano" (`in` False). Hash field immutable hote hobe.
+- `hash(a, b)` na, `hash((a, b))` tuple.
 - Shell: bhul folder theke `pip install -e .` (cwd check), PowerShell-e unclosed quote → `>>`.
 
 ## DSA tracker (Phase 2-e shuru)
@@ -99,9 +104,11 @@ Detail record: `dsa/EduStream_DSA_Record.pdf` (kothay, kon method/route-e, keno)
 - 2026-11-27: Frontend React (Vite + TS) — plain HTML player na. Sprint-e shudhu M4 player + M5 ask UI; Redux sprint-e na.
 - 2026-11-27: Python 3.13 (3.15 latest na) — AI/DB library wheel compatibility. venv milestone-wise (repo root-e ekta na) — dependency isolation per service.
 - 2026-11-27: Part 2 OOP crash course alada thakbe (Part 3-e merge proposal reject).
+- 2026-11-28: **Depth > deadline** — timeline pichale pichabe, full topic format (lite mode reject).
 - 2026-11-28: **Plan B** — M1 Sat porjonto, M2 2 din (Sun–Mon), M3 Tue, M4 Wed, M5 Thu din, M6 Thu rat. Protidin +1 hr M6 track. Hard stop Thu 10 PM; baki thakle Dec 5–6.
 
 ## Session log
 - 2026-10-02: Project setup, roadmap review, repo structure.
 - 2026-11-27: Deadline (Dec 4 joining) fix, 7-day sprint plan. Repo check: shudhu structure, code nai. `dsa/` record, wallpaper, PROGRESS.md repo-te sync. Milestone table sprint date-e, Phase 2 (DSA + AWS) plan add. Frontend = React decision. M1 Part 1 setup complete (Python install theke pytest green). Defend quiz: venv vs vendor, editable install.
-- 2026-11-28: Day 2. M1 behind (~1 din) → Plan B re-plan + M6 track. Part 2 Topic 1 exercise review.
+- 2026-11-28: Day 2. M1 behind (~1 din) → Plan B re-plan + M6 track. Topic 1–4 done. Pace discussion → depth > deadline decision.
+- 2026-11-29: Topic 5 done (repr/eq/hash, hash mutation Break, Entity vs Value Object Defend).
