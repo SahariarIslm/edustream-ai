@@ -1,6 +1,6 @@
 # EduStream AI — Project Context
 
-Last updated: 2026-11-27
+Last updated: 2026-11-28
 
 ## Ki banacchi
 Video-based learning platform: course/lesson/enrollment backend (Django + DRF), video upload → FFmpeg → HLS streaming, transcript-based AI tutor (RAG), AWS-e deploy. Goal: Sahariar-ke senior Python backend + AI engineer level-e niye jawa.
@@ -10,8 +10,18 @@ Video-based learning platform: course/lesson/enrollment backend (Django + DRF), 
 - DSA decision record: `dsa/DSA_LOG.md` → `dsa/EduStream_DSA_Record.pdf`
 - Wallpaper: `docs/edustream_sprint_wallpaper_4k.png`
 
+## Frontend
+- **Frontend = React** (Vite + React + TypeScript), folder `frontend/`. Plain HTML player na.
+- Sprint scope (thin slice, minimum): M4-e HLS video player (`hls.js`), M5-e "Ask this video" UI (question box + timestamp click korle video seek). Course list/enroll page optional, somoy thakle.
+- State: `useState` + `fetch`/TanStack Query; Redux Toolkit sprint-e na (overkill).
+- Backend dependency: Django-e `django-cors-headers` (M2/M3), JWT/token auth header React theke.
+- Node.js install lagbe M4 (Wed Dec 2)-er age.
+- Focus Python backend + AI; React strong area, tai frontend-e teaching/comparison lagbe na, shudhu integration point (CORS, auth, HLS) bujhabe.
+
 ## Deadline
 **Dec 3, 2026-er moddhe 6 milestone-er thin slice complete — non-negotiable.** Dec 4 new office joining. Full effort, kintu 7 hrs ghum rakhbo (ghum chhara shekha mone thake na, ar Dec 4-e fresh thakte hobe).
+
+**Schedule (Plan B, 2026-11-28 theke):** M1 Nov 27–28 · M2 Nov 29–30 · M3 Dec 1 · M4 Dec 2 · M5 Dec 3 (din) · M6 Dec 3 (rat, hard stop 10 PM). Protidin +1 hr "M6 track" (AWS/deploy prep). M6 shesh na hole Dec 5–6. Detail: `PROGRESS.md`.
 
 ## Learner profile
 - Strong: PHP, Laravel, JavaScript/TypeScript, React/Next.js, Docker, AWS (SAA certified)
@@ -42,6 +52,12 @@ Niche reference mapping. Shekhar shomoy eta extend korbe.
 | `composer.json` | `pyproject.toml` | |
 | PHPUnit | pytest | Plain `assert`, fixtures = setUp/factories |
 | `===` strict compare | `==` value, `is` identity | Python-e loose type juggling nai (`"1" == 1` False) |
+| `composer require-dev` | `[project.optional-dependencies] dev` → `pip install -e ".[dev]"` | |
+| PSR-4 autoload / `dump-autoload` | `[tool.setuptools.packages.find] where=["src"]` + `pip install -e .` (editable) | Editable = link, code copy na; `pyproject.toml` badlale reinstall |
+| — (Composer nijei build kore) | `[build-system]` (setuptools) | Na thakle installable package hoy na |
+| Typed param `string $x` (runtime TypeError) | Type hint `x: str` | **Runtime-e enforce hoy na** — shudhu editor/mypy |
+| `"false"` string truthy, `"0"` falsy | Shob non-empty string truthy (`"False"`, `"0"` o) | `is_*` method-e real `bool` return |
+| winget/apt/brew (system) vs Composer (project) | `py install 3.13` (Install Manager) vs pip | venv security boundary na, shudhu isolation |
 
 ### Python OOP vs PHP OOP
 | PHP | Python | Difference / trap |

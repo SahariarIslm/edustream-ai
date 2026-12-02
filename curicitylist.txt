@@ -1,0 +1,23 @@
+1. Composer-e vendor/ thake, Python-e .venv/. Duitar shobcheye boro difference ki? Ar oi difference-er jonno project-e ki shubidha hoy?
+2. pip install -e . ar pip install .-er moddhe difference ki? Development-e amra -e keno use korlam?
+3. .venv\pyvenv.cfg
+4. Interview Q: "__init__ ki constructor?" Thik bolte gele na, eta initializer. Object age toiri kore __new__, tarpor __init__ sheta-ke shajay. Shadharon kaaje __new__ lage na, kintu ei difference jana thakle senior impression dey.
+5. Python-e type hint enforce hoy?
+6. fail late, fail fast, __post_init__-e validation.
+7. Infinite recursion: setter-er bhitore self.duration_minutes = value likhle setter nijeke-i abar call kore → RecursionError. Bhitore value store korte hobe alada naam-e: self._duration_minutes.
+8. Property vs method: shosta, argument chara derived value hole property (lesson.is_long). Bhari kaaj, side effect, ba argument lagle method.
+9. is_long is a read-only property
+10. __repr__ Developer (debug, log, REPL, list-er bhitore)
+11. Python-e __eq__ define na korle == identity check kore, mane PHP-r ===-er moto. PHP developer-ra eta-te prochur dhora khay.
+12. NotImplemented
+13. __hash__: set/dict-e rakhte
+14. Python: set ar dict key hash diye O(1) lookup kore. Part 3-e EnrollmentService duplicate check-e eta-i use korbo (DSA log).
+15. lesson1 in s → False print(s) korle dekhbe lesson1 set-er bhitorei ache, tobu in bolche nai. Keno:
+
+    s = {lesson1}: set hash(("Python OOP", 45)) ber kore oi number-er bucket-e object-ta rakhe. Laravel cache-e jemon key diye value rakho, oi rokom.
+    lesson1.duration_minutes = 50: object change holo, tai hash-o change holo hash(("Python OOP", 50)). Kintu set-e object roye geche puron bucket-ei.
+    lesson1 in s: set notun hash diye onno bucket-e khoje → paay na → False.
+16. MRO = Method Resolution Order
+17. Multiple inheritance + diamond
+18. 3. Mixin ≈ trait, kintu alada.
+
